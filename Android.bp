@@ -29211,6 +29211,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libudf.so",
             ],
             shared_libs: [
+                "libunwindstack_shim_rubyx",
                 "liblog",
                 "libbase",
                 "libunwindstack",
@@ -32243,6 +32244,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libmtk_vt_service.so",
             ],
             shared_libs: [
+                "libgui_shim_rubyx",
                 "libandroid_runtime",
                 "libbinder",
                 "libutils",
@@ -32357,6 +32359,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink-mtk.so",
             ],
             shared_libs: [
+                "libgui_shim_rubyx",
                 "libaudioclient_shim",
                 "libbinder",
                 "libcutils",
