@@ -32400,6 +32400,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsource.so",
             ],
             shared_libs: [
+                "libsource_shim_rubyx",
                 "libui_shim",
                 "libbinder",
                 "libcutils",
